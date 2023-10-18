@@ -2,15 +2,20 @@
 
 ---
 
-### Dark mode
+### Light mode / Select language
 
----
+<img src="https://github.com/eugenia1984/portfolio/assets/72580574/5653ace6-c89f-4e4b-89d1-b804c33caf1a" width="480" alt="porfolio maria eugenia costa modo light" />
 
-### Light mode
+
+### Dark mode /  Select language
+
+<img src="https://github.com/eugenia1984/portfolio/assets/72580574/dbe982c8-ecff-47ee-83e8-5ff57b8fb8eb" width="480" alt="porfolio maria eugenia costa modo dark" />
 
 ---
 
 ### Lighthouse report
+
+<img src="https://github.com/eugenia1984/portfolio/assets/72580574/f56df6f5-23d8-4595-96fe-829f7f326f2c" width="400" alt="porfolio maria eugenia costa lighthouse report" />
 
 ---
 
@@ -28,7 +33,7 @@
 
 ## Demo📦
 
-📌 (bulding...)
+📌 [https://portfolio-mec.netlify.app/](https://portfolio-mec.netlify.app/)
 
 ---
 
@@ -38,54 +43,69 @@
 
 ✔️ Integration with **MUI** supporting **Dark mode**.
 
-✔️ Uses the following integrations:
-
-- @emotion/react
-
-- @emotion/styled
-
-- @mui/icons-material
+✔️ Uses the following integrations: @emotion/react / @emotion/styled / @mui/icons-material /  react-hot-toast
   
-🔜 404 error page
+🔜 Home page, where you can download the curriculum or visit the [GitHub](https://github.com/eugenia1984) and [LinkedIn](https://github.com/eugenia1984) profiles
+
+🔜 About page, with a short presentation and my technologies.
+
+🔜 Proyects page, where you can take a look to some projects with the GitHub repository and a live demo.
+
+🔜 Experience page, where you can read about my work experience.
+
+🔜 Contact page, with a contact form.
+
+🔜 404 error page, that redirect to Home page
 
 ---
 
 ## Project Structure🛠️
 
-Inside of theo project, you'll see the following folders and files:
+Inside of the project, you'll see the following folders and files:
 
 ```
 |
+├── node_modules/
+|
 ├── public/
+|   ├── screens/
+|   |   ├── appartamentos.png
+|   |   ├── binance-l.png
+|   |   └─ euge.png
+|   |
 │   ├── maria-eugenia-costa-en.pdf
 │   ├── maria-eugenia-costa-es.pdf
 │   ├── maria-eugenia-costa-pt.pdf
-|   └── vite.svg
+|  
 |   
 ├── src/
 |   ├── assets/
-|   |   ├── react.scg
+|   |   ├── bootstrap.svg
+|   |   └─ (all the technologies icons that are shown in the portfolio)
 |   |
 │   ├── components/
 │   │   ├── atom/
-|   |   |   └── TitleH2.tsx
+|   |   |    ├── NewWindowButton.tsx
+|   |   |    ├── NewWindowButtonsStyles.css
+|   |   |    ├── ParallarText.tsx
+|   |   |    ├── PrimaryButton.tsx
+|   |   |    └── SecondaryButton.tsx
+|   |   |
 │   │   ├── template/
-|   |   |    ├──  about/
-|   |   |    ├── contact/
-|   |   |    ├── footer/
-|   |   |    ├── header/
-|   |   |    ├── hero/
-|   |   |    └──project/
-|   |   └─ MyApp.tsx
+|   |        ├──  about/
+|   |        ├── contact/
+|   |        ├── experience /
+|   |        ├── footer/
+|   |        ├── header/
+|   |        ├── hero/
+|   |        └──project/
 |   |
 |   ├── context
-|   |   └── LanguageContext.tsx
+|   |   ├── LanguageContext.tsx
+|   |   └── ThemeContext.tsx
 |   |
-|   ├── theme
-|   |
-|   └── utils
+|   └── utils/
 |
-├── App.css
 ├── App.txs
 ├── index.css
 ├── main.tsx
@@ -116,10 +136,10 @@ All commands are run from the root of the project, from a terminal:
 | ------- | ------ |
 | `npm install`  | Installs dependencies |
 | `npm run dev`  | Starts local dev server at `localhost:3000` |
-| `npm build`    | Build your production site to `./dist/`     |                     
+| `npm build`    | Build your production site to `./dist/`     |    
 
 ---
 
-## Credits
 
-Assets designed by [Freepik](www.freepik.com).
+
+
